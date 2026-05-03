@@ -1,0 +1,18 @@
+{
+  "panelName": "DITZZ-CORE V4.0 PTERODACTYL PANEL",
+  "version": "3.0.0",
+  "creator": "@ditzztzyy",
+  "maintenanceMode": false,
+  "defaultResources": {
+    "minRam": 512,
+    "maxRam": 32768,
+    "minCpu": 25,
+    "maxCpu": 400,
+    "minDisk": 5120,
+    "maxDisk": 512000
+  },
+  "gameServers": [
+    "Minecraft", "CS2", "FiveM", "Palworld", "Rust", "Valheim", "Ark", "Terraria"
+  ],
+  "regions": ["Singapore", "New York", "Frankfurt", "Tokyo", "London"]
+}
